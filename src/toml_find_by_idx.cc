@@ -17,6 +17,7 @@
 #include <fstream>
 #include <vector>
 #include <toml.hpp>
+#include <csignal>
 
 #include <octave/oct.h>
 
